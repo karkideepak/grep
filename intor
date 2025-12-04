@@ -1,2 +1,6 @@
 Grep stands for global regular expression.
 Search for text within file.
+
+cat /etc/ssh/sshd_config |wc -l count total line of the config file
+
+search cat /etc/ssh/sshd_config | grep Port
