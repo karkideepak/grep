@@ -17,3 +17,12 @@ grep Port /etc/ssh/sshd_config | grep Port
 the above exmplaes are redudant
 
 
+cat character.txt
+grep Turtle character.txt
+find the lines that contain Turtle,
+
+grep -v Human character.txt
+this excludes Human
+
+grep -n Human character.txt
+displays the line number that matches the search results
