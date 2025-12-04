@@ -3,4 +3,17 @@ Search for text within file.
 
 cat /etc/ssh/sshd_config |wc -l count total line of the config file
 
-search cat /etc/ssh/sshd_config | grep Port
+search 
+cat /etc/ssh/sshd_config | grep Port
+
+cat /etc/ssh/sshd_config | grep -v Port
+printed every line that doesn't contains Port
+-v is the exlusion
+where as v is commonly known for verbose
+
+
+grep Port /etc/ssh/sshd_config | grep Port
+
+the above exmplaes are redudant
+
+
