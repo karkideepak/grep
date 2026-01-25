@@ -11,3 +11,11 @@ grep "apple" file.txt
 # output:
 # apple
 # pineapple
+
+
+# 2. Case-insensitive search
+grep -i "apple" file.txt
+# output:
+# apple
+# Apple pie
+# pineapple
