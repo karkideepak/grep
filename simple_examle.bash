@@ -31,3 +31,10 @@ grep -w "apple" file.txt
 # output:
 # apple
 
+# 5. Invert match (show lines that do NOT match)
+grep -v "apple" file.txt
+# output:
+# banana
+# Apple pie
+# orange
+
