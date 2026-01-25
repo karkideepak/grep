@@ -38,3 +38,8 @@ grep -v "apple" file.txt
 # Apple pie
 # orange
 
+# 6. Count matching lines
+grep -c "apple" file.txt
+# output:
+# 2
+
