@@ -26,3 +26,8 @@ grep -n "apple" file.txt
 # 1:apple
 # 5:pineapple
 
+# 4. Match whole word only
+grep -w "apple" file.txt
+# output:
+# apple
+
