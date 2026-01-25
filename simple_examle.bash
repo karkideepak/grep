@@ -19,3 +19,10 @@ grep -i "apple" file.txt
 # apple
 # Apple pie
 # pineapple
+
+# 3. Show line numbers with matches
+grep -n "apple" file.txt
+# output:
+# 1:apple
+# 5:pineapple
+
