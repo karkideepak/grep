@@ -1,0 +1,5 @@
+.*20\.22.46.\.88*
+# all of those liine containing the ip interaction 
+
+#sublime 
+#ctrl+ a, , ctrl +shift+l
