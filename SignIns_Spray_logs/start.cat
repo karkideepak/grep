@@ -1,0 +1,2 @@
+cat logs.cs | cut -d "," -f20
+  pull up all different ip addrss
