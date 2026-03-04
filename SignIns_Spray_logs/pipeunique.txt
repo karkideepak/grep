@@ -1,0 +1,2 @@
+cat logs.csv | cut -d "," -f20 | sort | uniq -c
+#display the total number of counts by ip address
