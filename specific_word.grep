@@ -1,0 +1,2 @@
+grep "error" /var/log/syslog
+# This command outputs every line in /var/log/syslog that contains the string "error".
