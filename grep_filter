@@ -1,0 +1,7 @@
+To split matching parts of a line into separate output lines: Use the -o option (print only the matched non-empty parts).
+echo "123 456 789" | grep -o "[0-9]*"
+
+This command will output:
+123
+456
+789
